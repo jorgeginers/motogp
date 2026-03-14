@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 95%;
+    --card: 0 0% 7%;
+    --card-foreground: 0 0% 95%;
+    --primary: 3 100% 44%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 70%;
+    --muted: 0 0% 8%;
+    --muted-foreground: 0 0% 40%;
+    --border: 0 0% 13%;
+    --destructive: 3 100% 44%;
+    --destructive-foreground: 0 0% 100%;
+    --radius: 4px;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: 'Barlow', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer utilities {
+  .gradient-racing {
+    background: linear-gradient(135deg, #e10600, #c50000);
+  }
+  .gradient-card {
+    background: hsl(var(--card));
+  }
+  .text-gradient-racing {
+    background: linear-gradient(135deg, #e10600, #ff4433);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .font-display {
+    font-family: 'Barlow Condensed', sans-serif;
+  }
+  .font-body {
+    font-family: 'Barlow', sans-serif;
+  }
+  .shadow-racing {
+    box-shadow: 0 0 20px rgba(225, 6, 0, 0.2);
+  }
+  .shadow-card {
+    box-shadow: 0 2px 12px rgba(0,0,0,0.4);
+  }
+  .accent-line {
+    height: 2px;
+    background: linear-gradient(90deg, #e10600, #ff4433, #e10600);
+  }
+}
